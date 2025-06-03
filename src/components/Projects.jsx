@@ -73,7 +73,7 @@ const Tab3 = () => {
     return (
         <>
             <p className="text-light w-75 fs-5 mx-auto">
-                My name is Abdulrahman Mohamed Keshk,These are some of my projects
+                My name is Abdelrhman Mohamed Keshk,These are some of my projects
             </p>
         </>
     )
@@ -89,7 +89,7 @@ const Projects = () => {
             <section id="projects">
                 <div className="projects-section">
                     <h2 className="section-title text-light mb-3 fs-1">My Projects</h2>
-                    <p className='sup-paragraph w-75 mb-5'>My name is Abulrahman, I live in Gharbia, El Mahalla El Kubra Center, These are some of my projects.</p>
+                    <p className='sup-paragraph w-75 mb-5'>My name is Abdelrhman,These are some of my projects.</p>
                     <div style={{ padding: "0 8.5%" }} className="container projects-tabs">
                         <ul className='projects-nav row'>
                             <li className={`${activeClass("tab1")}col-4`}><button onClick={() => setActiveTab("tab1")}>1st Section</button></li>
