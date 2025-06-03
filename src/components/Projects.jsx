@@ -73,7 +73,7 @@ const Tab3 = () => {
     return (
         <>
             <p className="text-light w-75 fs-5 mx-auto">
-                My name is Abdulrahman, I live in El-Mahalla El-Kubra, I am 16 years old, These are some of my projects
+                My name is Abdulrahman Mohamed Keshk,These are some of my projects
             </p>
         </>
     )
