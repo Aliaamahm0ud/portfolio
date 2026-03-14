@@ -1,5 +1,5 @@
 import Typewriter from './TypeWriterEffect';
-import mainImg from '../assets/images/main-img.svg'
+import mainImg from '../assets/images/my picture.jpg'
 import React from 'react';
 const Main = () => {
     return (
@@ -8,15 +8,15 @@ const Main = () => {
                 <div className="row row-gap-5">
                     <div className="type-writer-container col-12 col-lg-7">
                         <div className='welcome'>Welcome All In My Portifolio</div>
-                        <p className='my-type-writer'>Hi! I'm Abdulrahman Mohamed <br /> Keshk,
+                        <p className='my-type-writer'>Hi! I'm Aliaa Mahmoud <br /> ,
                             <Typewriter
-                                texts={[" FrontEnd Developer", " React JS Developer", " Web Developer"]}
+                                texts={[" Front-End Developer Using React "]}
                                 speed={200}
                                 deleteSpeed={100}
                                 delay={1000}
                             />
                         </p>
-                        <p className='sup-paragraph'>Hello Everyone I have 8 months Of Experience In web Development</p>
+                        
                         <a className="main-connect" href="#connect" rel="noopener noreferrer"><span>Let's Connect</span>
                             <svg className='connect-arrow-icon' xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="30" height="30" fill="currentColor">
                                 <path
@@ -33,5 +33,4 @@ const Main = () => {
         </main>
     );
 }
-
 export default React.memo(Main);

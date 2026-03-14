@@ -55,28 +55,21 @@ const Header = () => {
                                     <a onClick={() => activeLink("home")} className={`${activeClass("home")}nav-link`} aria-current="page" href="#home">Home</a>
                                 </li>
                                 <li className="nav-item">
+                                    <a onClick={() => activeLink("about")} className={`${activeClass("about")}nav-link`} aria-current="page" href="#about">About</a>
+                                </li>
+                                <li className="nav-item">
                                     <a onClick={() => activeLink("skills")} className={`${activeClass("skills")}nav-link`} href="#skills">Skills</a>
+                                </li>
+                                <li className="nav-item">
+                                    <a onClick={() => activeLink("services")} className={`${activeClass("services")}nav-link`} href="#services">Services</a>
                                 </li>
                                 <li className="nav-item">
                                     <a onClick={() => activeLink("projects")} className={`${activeClass("projects")}nav-link`} href="#projects">Projects</a>
                                 </li>
+                                
+                                
                                 <div className="d-flex align-items-center gap-3 w-100">
-                                    <div className="link-icons">
-                                        <li className="nav-item icon-link">
-                                            <a className="nav-link" href="#linkedin"><i className="fa-brands fa-linkedin-in" /></a>
-                                        </li>
-                                        <li className="nav-item icon-link">
-                                            <a className="nav-link" href="#facebook"><i className="fa-brands fa-facebook-f" /></a>
-                                        </li>
-                                        <li className="nav-item icon-link">
-                                            <a className="nav-link" href="#instagram"><i className="fa-brands fa-instagram" /></a>
-                                        </li>
-                                        <li className="nav-item icon-link">
-                                            <a className="nav-link" href="https://github.com/Abdelrhman-Keshk" rel="noreferrer" target="_blank">
-                                                <i className="fa-brands fa-github" />
-                                            </a>
-                                        </li>
-                                    </div>
+                                    
                                     <li className="nav-item">
                                         <a className="nav-link connect-link" href="#connect">Let's Connect</a>
                                     </li>

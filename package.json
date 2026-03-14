@@ -2,7 +2,7 @@
   "name": "react-portifolio",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://Abdelrhman-Keshk.github.io/My-Portifolio/",
+  "homepage": "https://Aliaamahm0ud.github.io/My-portfolio",
   "dependencies": {
     "@formspree/react": "^2.5.1",
     "@testing-library/jest-dom": "^5.17.0",
@@ -10,6 +10,7 @@
     "@testing-library/user-event": "^13.5.0",
     "bootstrap": "^5.3.3",
     "lottie-react": "^2.4.0",
+    "lucide-react": "^0.577.0",
     "postcss": "^8.4.47",
     "react": "^18.3.1",
     "react-circular-progressbar": "^2.1.0",
@@ -27,7 +28,7 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build -b deploy-branch"
+    "deploy": "gh-pages -d build "
   },
   "eslintConfig": {
     "extends": [
@@ -52,7 +53,7 @@
     "@types/bootstrap": "^5.2.10",
     "@types/progressbar.js": "^1.1.7",
     "@types/react-slick": "^0.23.13",
-    "gh-pages": "^6.1.1",
+    "gh-pages": "^6.3.0",
     "webpack": "^5.94.0",
     "webpack-dev-server": "^5.1.0"
   }

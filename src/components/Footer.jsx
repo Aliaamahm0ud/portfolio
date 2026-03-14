@@ -1,34 +1,34 @@
-import React from "react";
+import React from 'react';
+
 
 const Footer = () => {
-    return (
-        <footer>
-            <div className="footer-content container">
-                <div className="d-flex justify-content-between w-100 align-items-center">
-                    <a className="navbar-brand text-light" href="#home">Portifolio</a>
-                    <div className="link-icons">
-                        <li className="nav-item icon-link">
-                            <a className="nav-link" href="#linkedin"><i className="fa-brands fa-linkedin-in" /></a>
-                        </li>
-                        <li className="nav-item icon-link">
-                            <a className="nav-link" href="#facebook"><i className="fa-brands fa-facebook-f" /></a>
-                        </li>
-                        <li className="nav-item icon-link">
-                            <a className="nav-link" href="#instagram"><i className="fa-brands fa-instagram" /></a>
-                        </li>
-                        <li className="nav-item icon-link">
-                            <a className="nav-link" href="https://github.com/Abdelrhman-Keshk" rel="noreferrer" target="_blank">
-                                <i className="fa-brands fa-github" />
-                            </a>
-                        </li>
-                    </div>
-                </div>
-                <p className="sup-paragraph fs-5 fw-normal text-center text-lg-end w-100 ">
-                    --&copy; Copyrights 2024-- All Rights Reserved Here By Abdelrhman Mohamed Keshk
-                </p>
-            </div>
-        </footer>
-    );
-}
+  return (
+    <section id="thankyou" className="thankyou-section">
+      <div className="container">
+        <div className="thankyou-content">
+          {/* أيقونة أو شكل */}
+          <div className="thankyou-icon">
+            <i className="fa-regular fa-star"></i>
+            <i className="fa-regular fa-star"></i>
+            <i className="fa-regular fa-star"></i>
+          </div>
 
-export default React.memo(Footer);
+          {/* Thank You text */}
+          <h1 className="thankyou-title">
+             <span> Thank You</span>
+          </h1>
+
+          
+
+          {/* Back to top button */}
+          <a href="#home" className="back-to-top">
+            <i className="fa-solid fa-arrow-up"></i>
+            Back to Top
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Footer;

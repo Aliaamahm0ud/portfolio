@@ -1,6 +1,6 @@
-# Portfolio - Abdelrhman Keshk 🚀
+# Portfolio - Aliaa Mahmoud 🚀
 
-[![Live Demo](https://img.shields.io/badge/demo-online-green.svg)](https://abdelrhman-keshk.github.io/Portifolio-App/)
+
 [![React](https://img.shields.io/badge/React-18.x-61dafb.svg)](https://reactjs.org/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -8,9 +8,7 @@
 
 **[عربي](README_AR.md)** | **English**
 
-## 🌟 [Live Demo](https://abdelrhman-keshk.github.io/Portifolio-App/)
 
-![Portfolio Preview](src/assets/preview.png)
 
 ## 📋 Overview
 
@@ -66,7 +64,7 @@ Portifolio-App/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Abdelrhman-Keshk/Portifolio-App.git
+git clone https://github.com/Aliaamahm0ud/My-portfolio.git
 cd Portifolio-App
 ```
 
@@ -84,7 +82,7 @@ npm start
 yarn start
 ```
 
-The project will automatically open at `http://localhost:3000`
+<!-- The project will automatically open at `http://localhost:3000` -->
 
 4. **Build for production**
 ```bash
@@ -155,10 +153,10 @@ This project is licensed under the [MIT License](LICENSE)
 
 ## 👤 Contact
 
-**Abdelrhman Keshk**
 
-- 🌐 Portfolio: [abdelrhman-keshk.github.io/Portifolio-App](https://abdelrhman-keshk.github.io/Portifolio-App/)
-- 💼 GitHub: [@Abdelrhman-Keshk](https://github.com/Abdelrhman-Keshk)
+
+- 🌐 Portfolio: [https://github.com/Aliaamahm0ud/My-portfolio.git](https://github.com/Aliaamahm0ud/My-portfolio.git)
+- 💼 GitHub: [@Aliaa Mahmoud](https://github.com/Aliaamahm0ud/My-portfolio.git)
 - 📧 Email: [Add your email here]
 - 🔗 LinkedIn: [Add your LinkedIn here]
 
